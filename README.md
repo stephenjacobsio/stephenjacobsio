@@ -1,22 +1,14 @@
-### Hello World! 👋
+# Stephen Jacobs
 
-Stephen Jacobs here, a Software and Cloud Engineer with over a decade of experience in technology. The journey so far has been about solving complex problems and building reliable, efficient systems.
+Software engineer with more than 12 years of experience building .NET applications, APIs, integrations, and cloud services. I enjoy solving practical problems and making software straightforward to use and maintain.
 
-**What I Do:**
-- 💻 **Frontend & Backend Development:** Skilled in JavaScript, TypeScript, React, and Node.js, creating intuitive and responsive user interfaces.
-- 🌐 **Systems & Frameworks:** Proficient in C# and .NET, focusing on designing scalable, maintainable software solutions.
-- 🚀 **Learning & Evolving:** Continuously enhancing expertise in DevOps and Cloud Engineering, with a focus on Python, Go, and Kubernetes.
+My background spans C#, ASP.NET Core, SQL, REST and GraphQL APIs, React, AWS, Azure, Docker, Terraform, and CI/CD. I'm interested in hands-on software engineering, technical implementation, and systems integration.
 
-**GitHub Goals:**
-- 🌟 **Open Source Contributions:** Contributing to open-source projects to learn, share knowledge, and collaborate with other developers.
-- 📚 **Continuous Improvement:** Staying current with new technologies and industry best practices, with a focus on cloud infrastructure and modern development workflows.
+## Projects
 
-**What’s Happening Now:**
-- 🔭 **Current Focus:** Building and managing a homelab while exploring AWS, Redis, Grafana, Prometheus, Linux, orchestration, automation with Ansible and Terraform, and CI/CD pipelines.
-- 🌱 **Skills in Progress:** Diving deeper into monitoring and observability tools, infrastructure as code (IaC), and optimizing workflows with automation.
-- 👯 **Collaboration Interests:** Working on projects centered around sustainability, automation, cloud-native solutions, and scaling distributed systems.
+- [Endpoint](https://github.com/stephenjacobsio/endpoint) — self-hosted API development and testing workspace. [Live demo](https://endpoint-demo.onrender.com/)
+- [Task Tie](https://github.com/stephenjacobsio/task-tie) — self-hosted task and project manager. [Live demo](https://task-tie-demo.onrender.com/)
+- [Grapevine News](https://github.com/stephenjacobsio/grapevine-news) — RSS news reader with local weather and saved articles. [Live demo](https://grapevine-news.onrender.com/)
+- [Caffe Latte](https://github.com/stephenjacobsio/caffe-latte) — .NET REST API for coffee shop management, with a clean architecture.
 
-Feel free to connect, collaborate, or discuss ideas. Always open to learning from and working with others in the tech community!
-
-- 💬 **Reach Out:** Contact at contact@stephenjacobs.io
-- ⚡ **Fun Fact:** Growing a wide variety of cacti and experimenting with sustainable gardening practices.
+[Portfolio](https://stephen-jacobs-website.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/stephen-lloyd-jacobs/)
